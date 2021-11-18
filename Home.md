@@ -9,7 +9,7 @@ https://github.com
 ## With Search
 ```
 $ to github?andtech
-https://github.com/search?q=user%3A%40me+user%3Aandtechstudios+andtech
+https://github.com/search?q=user%3A%40me+andtech
 ```
 
 ## With Exact Search
